@@ -61,7 +61,7 @@ ANSIBLE_CONFIG=ansible.cfg ansible-playbook -i inventory.ini playbook.yml
 
 A continuación se muestra una captura de pantalla del resultado de la ejecución del Playbook de Ansible:
 
-![Ejecución de Ansible](ansible-lab/screenshot.jpg)
+![Ejecución de Ansible](./screenshot.jpg)
 
 ---
 
