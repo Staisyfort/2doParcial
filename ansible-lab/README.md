@@ -2,7 +2,7 @@
 
 Este proyecto consiste en un laboratorio para configurar y administrar dos servidores Linux utilizando Docker, administrándolos mediante Ansible.
 
-## 🎯 Objetivo de la práctica
+## Objetivo de la práctica
 El objetivo principal de esta práctica es aprender a orquestar y automatizar tareas de administración de sistemas sobre múltiples contenedores Docker (simulando servidores Linux independientes) usando Ansible. Específicamente:
 - Desplegar dos servidores basados en Ubuntu 24.04 mediante Docker Compose.
 - Preparar los entornos instalando Python 3 en cada contenedor.
@@ -11,7 +11,7 @@ El objetivo principal de esta práctica es aprender a orquestar y automatizar ta
 
 ---
 
-## 🚀 Guía de Uso
+## Guía de Uso
 
 ### 1. Iniciar los contenedores (Servidores Docker)
 Para construir e iniciar los servidores en segundo plano, ejecute el siguiente comando desde la raíz del proyecto (`ansible-lab`):
@@ -57,15 +57,15 @@ ANSIBLE_CONFIG=ansible.cfg ansible-playbook -i inventory.ini playbook.yml
 
 ---
 
-## 📸 Evidencia de Ejecución Exitosa
+## Evidencia de Ejecución Exitosa
 
 A continuación se muestra una captura de pantalla del resultado de la ejecución del Playbook de Ansible:
 
-![Ejecución Exitosa de Ansible](screenshot.jpg)
+![Ejecución de Ansible](ansible-lab/screenshot.jpg)
 
 ---
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 El repositorio está organizado de la siguiente manera:
 ```text
@@ -73,6 +73,6 @@ ansible-lab/
 ├── docker-compose.yml   # Definición de los servidores Docker
 ├── inventory.ini        # Archivo de inventario para Ansible
 ├── playbook.yml         # Playbook con las tareas automatizadas
-├── screenshot.jpg       # Captura de pantalla de la ejecución exitosa
-└── README.md            # Documentación del proyecto (este archivo)
+├── screenshot.jpg       # Captura de pantalla de la ejecución
+└── README.md            # Documentación del proyecto
 ```
