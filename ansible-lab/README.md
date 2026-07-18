@@ -49,10 +49,10 @@ ansible docker -i inventory.ini -m ping
 ```
 
 ### 4. Ejecutar el Playbook de Ansible
-Para iniciar la ejecución del playbook que automatiza todas las tareas en ambos servidores, ejecute el siguiente comando:
+Para iniciar la ejecución del playbook de manera limpia y sin advertencias, ejecute el siguiente comando indicando la ruta del archivo de configuración:
 
 ```bash
-ansible-playbook -i inventory.ini playbook.yml
+ANSIBLE_CONFIG=ansible.cfg ansible-playbook -i inventory.ini playbook.yml
 ```
 
 ---

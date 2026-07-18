@@ -5,11 +5,11 @@
   tasks:
     - name: Mostrar el nombre del host
       ansible.builtin.debug:
-        msg: "El nombre del host es: {{ ansible_hostname }}"
+        msg: "El nombre del host es: {{ ansible_facts['hostname'] }}"
 
     - name: Mostrar el sistema operativo
       ansible.builtin.debug:
-        msg: "El sistema operativo es: {{ ansible_distribution }} {{ ansible_distribution_version }}"
+        msg: "El sistema operativo es: {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_version'] }}"
 
     - name: Crear el directorio /tmp/ansible-demo
       ansible.builtin.file:
@@ -21,8 +21,8 @@
       ansible.builtin.copy:
         dest: /tmp/ansible-demo/info.txt
         content: |
-          Nombre del servidor: {{ ansible_hostname }}
-          Sistema operativo: {{ ansible_distribution }} {{ ansible_distribution_version }}
+          Nombre del servidor: {{ ansible_facts['hostname'] }}
+          Sistema operativo: {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_version'] }}
         mode: '0644'
 
     - name: Crear mediante un loop los directorios logs, backup, config
@@ -38,4 +38,5 @@
     - name: Mostrar un mensaje únicamente cuando el sistema operativo sea Ubuntu
       ansible.builtin.debug:
         msg: "Servidor detectado con Ubuntu. ¡Hola desde Ansible!"
-      when: ansible_distribution == 'Ubuntu'
+      when: ansible_facts['distribution'] == 'Ubuntu'
+
